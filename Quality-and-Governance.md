@@ -21,23 +21,48 @@ O workflow `Quality Gate` valida:
 5. `lint:eslint`
 6. `build`
 
+Se qualquer etapa falhar, o status `validate` falha e o merge fica bloqueado nas branches protegidas.
+
+## Política do repositório único
+
+O `package.json` da raiz existe apenas para `tooling` e scripts de orquestração. Dependências de aplicação devem ser instaladas por workspace:
+
+- frontend: `npm i <pacote> -w front`
+- backend: `npm i <pacote> -w back`
+
+O CI protege isso com `guard:root-package`.
+
 ## Branch strategy
 
 - `main`: baseline estável
 - `develop`: integração contínua da equipe
-- `feature/*`, `fix/*`, `refactor/*`, `chore/*`: trabalho diário
+- `feat/*`, `fix/*`, `docs/*`, `refactor/*`, `chore/*`, `ci/*`, `build/*`, `style/*`, `perf/*`, `test/*`, `revert/*`: trabalho diário
 
 Regras importantes:
 
-- PR para `main` sai de `develop`
-- `main` exige validação e aprovação
-- liderança técnica centraliza a aprovação/merge final
+- `develop` e `main` aceitam mudanças apenas por pull request
+- push direto e force-push em `develop` e `main` são bloqueados
+- PR para `main` sai exclusivamente de `develop`
+- `main` exige `validate` e aprovação de `CODEOWNERS`
+- `develop` também depende de `validate`
+- `@JV-L0pes` e `@Leo-Slv` possuem bypass apenas sobre exigências de pull request na `main`, sem liberar push direto
 
 ## Segurança e apoio
 
 - Biome para formatação e lint base
 - ESLint para qualidade complementar e segurança
 - Snyk via extensão do VS Code
+
+## Convenções obrigatórias
+
+As mensagens de commit seguem `Conventional Commits` e os nomes das branches seguem o mesmo vocabulário-base.
+
+Exemplos válidos:
+
+- branch: `feat/auth-jwt`
+- branch: `docs/product-backlog-epics`
+- commit: `feat(auth): add jwt login flow`
+- commit: `docs(agile): restructure product backlog by epics`
 
 ## Referências no repo
 

@@ -10,6 +10,21 @@
 | Responsável Técnico | João Victor Lopes Rosa |
 | Time de Desenvolvimento | Demais membros da organização `ErrorSquad-ABP` |
 
+## Product backlog
+
+O product backlog do projeto foi reorganizado por épicos e `User Stories`, em vez de permanecer como uma lista plana de itens.
+
+Mapa atual:
+
+- `EP-01` Identidade e Acesso
+- `EP-02` Estrutura Organizacional
+- `EP-03` Clientes e Leads
+- `EP-04` Negociações
+- `EP-05` Dashboards e Filtros
+- `EP-06` Auditoria e Entrega Final
+
+Essa organização deixa mais clara a ordem de implementação, as dependências técnicas e o valor de negócio de cada bloco.
+
 ## Sprints
 
 | Sprint | Período |
@@ -17,6 +32,12 @@
 | Sprint 1 | 24/03/2026 a 14/04/2026 |
 | Sprint 2 | 15/04/2026 a 21/05/2026 |
 | Sprint 3 | 22/05/2026 a 11/06/2026 |
+
+Foco sugerido:
+
+- Sprint 1: autenticação, RBAC, usuários, equipes, lojas, clientes e leads
+- Sprint 2: negociações, histórico, dashboard operacional e filtros temporais
+- Sprint 3: dashboard analítico, auditoria, documentação final e hardening técnico
 
 ## Direção de trabalho
 

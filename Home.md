@@ -9,7 +9,7 @@ Wiki inicial do projeto `ABP3-Sistema-Gestao-Leads`, mantido pela equipe `ErrorS
 - backend: `NestJS`
 - banco: `PostgreSQL`
 - estratégia de repositório: `single repository`
-- arquitetura do backend: `monólito modular` em camadas
+- arquitetura do backend: `monólito modular` com `DDD` e `Clean Architecture`
 
 ## Objetivo da solução
 
@@ -21,11 +21,22 @@ Desenvolver um sistema web para gestão de leads comerciais, negociação e dash
 - rastreabilidade operacional;
 - capacidade de evolução ao longo das sprints.
 
+## Estado atual da base
+
+O projeto já possui uma fundação técnica e documental inicial pronta para o desenvolvimento incremental:
+
+- `front` em `Next.js` e `back` em `NestJS`;
+- quality gate com `Biome`, `ESLint` e `TypeScript`;
+- estratégia SQL versionada com `migrations` e `seeds`;
+- governança de branches, commits e pull requests;
+- product backlog reorganizado por épicos e user stories.
+
 ## Navegação
 
 - [[Architecture]]
 - [[Frontend-Next]]
 - [[Backend-Nest]]
+- [[Product-Backlog]]
 - [[API-and-Contracts]]
 - [[Data-and-SQL]]
 - [[Quality-and-Governance]]
@@ -47,3 +58,4 @@ Esta Wiki resume o estado atual do projeto, mas a documentação versionada no r
 
 - README do repo: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads
 - docs do projeto: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/tree/main/docs
+- backlog do produto: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/product-backlog.md
