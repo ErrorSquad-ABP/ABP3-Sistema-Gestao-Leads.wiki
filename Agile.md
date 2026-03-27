@@ -29,11 +29,12 @@ Essa organização deixa mais clara a ordem de implementação, as dependências
 
 Os artefatos da Sprint 1 já estão formalizados no repositório:
 
-- Sprint Planning
-- Sprint Goal
-- Sprint Backlog
+- Sprint 1 Planning
+- Sprint 1 Goal
+- Sprint 1 Backlog
+- Sprint 1 Task Board
 
-Eles foram criados para transformar o backlog priorizado em um plano executável, com meta clara, escopo comprometido, fora de escopo, riscos, dependências e backlog operacional por frentes.
+Eles foram criados para transformar o backlog priorizado em um plano executável, com meta clara, escopo comprometido, fora de escopo, riscos, dependências, backlog operacional por frentes e cards prontos para quadro Kanban.
 
 ## Sprints
 
@@ -61,7 +62,8 @@ Foco sugerido:
 - visão ágil: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/README.md
 - definition of done: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/definition-of-done.md
 - product backlog: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/product-backlog.md
-- sprint planning: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-planning.md
-- sprint goal: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-goal.md
-- sprint backlog: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-backlog.md
+- sprint 1 planning: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-planning.md
+- sprint 1 goal: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-goal.md
+- sprint 1 backlog: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-backlog.md
+- sprint 1 task board: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-task-board.md
 - sprints: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprints.md

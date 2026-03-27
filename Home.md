@@ -30,7 +30,7 @@ O projeto já possui uma fundação técnica e documental inicial pronta para o 
 - estratégia SQL versionada com `migrations` e `seeds`;
 - governança de branches, commits e pull requests;
 - product backlog reorganizado por épicos e user stories;
-- artefatos da Sprint 1 formalizados em planning, goal e backlog.
+- artefatos da Sprint 1 formalizados em planning, goal, backlog e task board.
 
 ## Navegação
 
@@ -38,9 +38,10 @@ O projeto já possui uma fundação técnica e documental inicial pronta para o 
 - [[Frontend-Next]]
 - [[Backend-Nest]]
 - [[Product-Backlog]]
-- [[Sprint-Planning]]
-- [[Sprint-Goal]]
-- [[Sprint-Backlog]]
+- [[Sprint-1-Planning]]
+- [[Sprint-1-Goal]]
+- [[Sprint-1-Backlog]]
+- [[Sprint-1-Task-Board]]
 - [[API-and-Contracts]]
 - [[Data-and-SQL]]
 - [[Quality-and-Governance]]
@@ -63,4 +64,4 @@ Esta Wiki resume o estado atual do projeto, mas a documentação versionada no r
 - README do repo: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads
 - docs do projeto: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/tree/main/docs
 - backlog do produto: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/product-backlog.md
-- sprint planning: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-planning.md
+- sprint 1 planning: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-planning.md

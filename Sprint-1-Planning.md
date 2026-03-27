@@ -1,4 +1,4 @@
-# Sprint Planning
+# Sprint 1 Planning
 
 ## Visão geral
 
@@ -31,6 +31,7 @@ Isso corresponde aos épicos:
 
 ## Fonte de verdade
 
-- sprint planning: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-planning.md
-- sprint goal: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-goal.md
-- sprint backlog: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-backlog.md
+- sprint 1 planning: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-planning.md
+- sprint 1 goal: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-goal.md
+- sprint 1 backlog: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-backlog.md
+- sprint 1 task board: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-task-board.md

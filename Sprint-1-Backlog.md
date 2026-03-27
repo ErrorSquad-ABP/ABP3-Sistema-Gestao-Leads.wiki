@@ -1,4 +1,4 @@
-# Sprint Backlog
+# Sprint 1 Backlog
 
 ## Visão geral
 
@@ -25,5 +25,6 @@ O backlog operacional está alinhado principalmente com:
 
 ## Fonte de verdade
 
-- sprint backlog: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-backlog.md
-- sprint planning: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-planning.md
+- sprint 1 backlog: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-backlog.md
+- sprint 1 planning: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-planning.md
+- sprint 1 task board: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-task-board.md

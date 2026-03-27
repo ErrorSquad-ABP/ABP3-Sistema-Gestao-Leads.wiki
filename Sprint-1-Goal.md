@@ -1,4 +1,4 @@
-# Sprint Goal
+# Sprint 1 Goal
 
 ## Objetivo atual da Sprint 1
 
@@ -26,5 +26,6 @@ Ao final da sprint, o time deve conseguir demonstrar:
 
 ## Fonte de verdade
 
-- sprint goal: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-goal.md
-- sprint planning: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-planning.md
+- sprint 1 goal: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-goal.md
+- sprint 1 planning: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-planning.md
+- sprint 1 backlog: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-backlog.md
