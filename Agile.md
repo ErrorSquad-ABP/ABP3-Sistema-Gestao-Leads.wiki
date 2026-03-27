@@ -25,6 +25,16 @@ Mapa atual:
 
 Essa organização deixa mais clara a ordem de implementação, as dependências técnicas e o valor de negócio de cada bloco.
 
+## Artefatos da Sprint 1
+
+Os artefatos da Sprint 1 já estão formalizados no repositório:
+
+- Sprint Planning
+- Sprint Goal
+- Sprint Backlog
+
+Eles foram criados para transformar o backlog priorizado em um plano executável, com meta clara, escopo comprometido, fora de escopo, riscos, dependências e backlog operacional por frentes.
+
 ## Sprints
 
 | Sprint | Período |
@@ -51,4 +61,7 @@ Foco sugerido:
 - visão ágil: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/README.md
 - definition of done: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/definition-of-done.md
 - product backlog: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/product-backlog.md
+- sprint planning: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-planning.md
+- sprint goal: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-goal.md
+- sprint backlog: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-backlog.md
 - sprints: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprints.md

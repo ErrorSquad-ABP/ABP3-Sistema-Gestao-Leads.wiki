@@ -29,7 +29,8 @@ O projeto já possui uma fundação técnica e documental inicial pronta para o 
 - quality gate com `Biome`, `ESLint` e `TypeScript`;
 - estratégia SQL versionada com `migrations` e `seeds`;
 - governança de branches, commits e pull requests;
-- product backlog reorganizado por épicos e user stories.
+- product backlog reorganizado por épicos e user stories;
+- artefatos da Sprint 1 formalizados em planning, goal e backlog.
 
 ## Navegação
 
@@ -37,6 +38,9 @@ O projeto já possui uma fundação técnica e documental inicial pronta para o 
 - [[Frontend-Next]]
 - [[Backend-Nest]]
 - [[Product-Backlog]]
+- [[Sprint-Planning]]
+- [[Sprint-Goal]]
+- [[Sprint-Backlog]]
 - [[API-and-Contracts]]
 - [[Data-and-SQL]]
 - [[Quality-and-Governance]]
@@ -59,3 +63,4 @@ Esta Wiki resume o estado atual do projeto, mas a documentação versionada no r
 - README do repo: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads
 - docs do projeto: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/tree/main/docs
 - backlog do produto: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/product-backlog.md
+- sprint planning: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-planning.md
