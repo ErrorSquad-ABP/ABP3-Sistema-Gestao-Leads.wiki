@@ -10,7 +10,6 @@
 - Goal: [`sprint-1-goal.md`](Sprint-1-Goal)
 - Backlog: [`sprint-1-backlog.md`](Sprint-1-Backlog)
 - Planejamento detalhado: [`sprint-1-planning.md`](Sprint-1-Planning)
-- Task Board: [`sprint-1-task-board.md`](Sprint-1-Task-Board)
 
 ## Sprint 2
 

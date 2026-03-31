@@ -30,8 +30,6 @@ Esta Wiki mantém paridade 1:1 com os artefatos versionados em `docs/` no reposi
 - [[Sprint-1-Planning]]
 - [[Sprint-1-Goal]]
 - [[Sprint-1-Backlog]]
-- [[Sprint-1-Task-Board]]
-- [[Sprint-1-Task-Board-CSV]]
 - [[Sprints]]
 
 ### Artefatos legados e auxiliares

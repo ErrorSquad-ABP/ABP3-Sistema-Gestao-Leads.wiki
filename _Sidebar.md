@@ -19,8 +19,6 @@
 - [[Sprint-1-Planning]]
 - [[Sprint-1-Goal]]
 - [[Sprint-1-Backlog]]
-- [[Sprint-1-Task-Board]]
-- [[Sprint-1-Task-Board-CSV]]
 - [[Sprints]]
 - [[Documentation-Templates]]
 - [[Document-Template]]

@@ -27,8 +27,6 @@
 - [`sprint-1-goal.md`](Sprint-1-Goal)
 - [`sprint-1-backlog.md`](Sprint-1-Backlog)
 - [`sprint-1-planning.md`](Sprint-1-Planning)
-- [`sprint-1-task-board.md`](Sprint-1-Task-Board)
-- [`sprint-1-task-board.csv`](Sprint-1-Task-Board-CSV)
 - [`sprints.md`](Sprints)
 
 ## Direção de trabalho
