@@ -1,38 +1,121 @@
-# Frontend Next
+> Espelho versionado de `docs/architecture/next-frontend.md`.
+> Fonte primária: [repositório](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/develop/docs/architecture/next-frontend.md).
 
-## Papel do frontend
+# Frontend com Next.js
 
-O `front` é a aplicação web em `Next.js`, responsável pela experiência do usuário e consumo da API em `NestJS`.
+## O que é o Next.js
 
-O frontend não é a fonte oficial das regras de negócio. Ele deve montar a experiência web, consumir contratos estáveis da API e respeitar permissões definidas no backend.
+`Next.js` é o framework escolhido para a aplicação web do projeto. Ele oferece uma base estruturada para React com roteamento, renderização no servidor, composição por layout e separação mais clara entre código que roda no servidor e código que roda no navegador.
 
-## Direção técnica
+Referências oficiais:
 
-- App Router
-- `Server Components` por padrão
-- `Client Components` apenas quando houver necessidade real de interação no navegador
-- organização por `app`, `modules` e `shared`
-- integração HTTP centralizada fora dos componentes visuais
+- Getting started: https://nextjs.org/docs/app/getting-started
+- App Router: https://nextjs.org/docs/app
+- Server and Client Components: https://nextjs.org/docs/app/getting-started/server-and-client-components
+- Data fetching: https://nextjs.org/docs/app/building-your-application/data-fetching
 
-## Regras práticas
+## Por que o projeto vai usar Next.js
 
-- não duplicar regra crítica do backend;
-- não esconder permissão apenas no frontend;
-- centralizar integração HTTP fora dos componentes visuais;
-- usar `NEXT_PUBLIC_API_URL` e `API_INTERNAL_URL` corretamente.
-- priorizar composição de tela no servidor sempre que possível.
+O frontend deste projeto foi definido em `Next.js` porque a equipe quer uma aplicação web organizada, com boa base para crescer e com fronteira clara em relação à API em `NestJS`.
 
-## Estrutura-base
+Os principais motivos são:
+
+- App Router mais adequado para estruturar páginas, layouts e fluxos;
+- suporte natural a `Server Components`, reduzindo código desnecessário no cliente;
+- boa organização para uma aplicação que vai crescer por módulos;
+- integração simples com `TypeScript`;
+- alinhamento com a ideia de separar a experiência web da API, sem misturar backend de negócio no frontend.
+
+## Como o Next.js será usado neste projeto
+
+No repositório, o frontend seguirá esta linha:
+
+- `front` será uma aplicação `Next.js`;
+- `back` será uma aplicação `NestJS`;
+- a comunicação entre os dois acontecerá exclusivamente por `HTTP/JSON`;
+- o frontend não conterá regra crítica de autorização, persistência ou auditoria.
+
+Em outras palavras: o `Next.js` será usado para a experiência web, enquanto a API em `NestJS` continuará sendo a fonte oficial das regras de negócio e segurança.
+
+## Estrutura esperada
 
 ```text
-front/src/
+src/
 ├── app/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── globals.css
 ├── modules/
+│   └── leads/
+│       ├── components/
+│       ├── server/
+│       ├── hooks/
+│       └── types/
 └── shared/
+    ├── components/
+    ├── config/
+    ├── hooks/
+    ├── types/
+    └── utils/
 ```
 
-## Referências no repo
+## Regra de uso das pastas
 
-- guia rápido: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/architecture/next-frontend.md
-- visão do front: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/front/README.md
-- visão arquitetural: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/architecture/README.md
+- `app`: estrutura global da aplicação, rotas, layouts, páginas e estilos globais.
+- `modules`: organização por feature ou domínio de negócio do frontend.
+- `shared`: elementos realmente reutilizáveis entre múltiplos módulos.
+- `server`: integração com a API, composição de dados no servidor e adaptação de contrato.
+- `hooks`: comportamento de interface e interação local do cliente, quando necessário.
+
+## Guia rápido de uso no dia a dia
+
+### Quando usar `Server Components`
+
+Use por padrão quando a tela:
+
+- só precisa renderizar dados;
+- pode montar a interface no servidor;
+- não depende de evento de clique, input controlado ou estado interativo do navegador.
+
+### Quando usar `Client Components`
+
+Use `use client` apenas quando a tela ou componente precisar de:
+
+- estado interativo no navegador;
+- eventos como clique, digitação ou drag and drop;
+- hooks do cliente, como `useState`, `useEffect` e afins;
+- APIs do navegador.
+
+### Onde buscar dados da API
+
+O padrão esperado é:
+
+- buscar dados no servidor sempre que possível;
+- centralizar chamadas HTTP em `modules/*/server` ou `shared`;
+- evitar `fetch` espalhado em componentes visuais;
+- manter o contrato com a API explícito.
+
+### O que não fazer
+
+- não duplicar regra de negócio do backend;
+- não esconder permissão somente no frontend;
+- não transformar `shared` em pasta de sobras;
+- não usar `use client` por reflexo;
+- não acoplar componente visual diretamente a detalhes de infraestrutura.
+
+## Variáveis de ambiente
+
+- `NEXT_PUBLIC_API_URL`: URL pública usada por código exposto ao navegador.
+- `API_INTERNAL_URL`: URL usada pelo servidor do frontend para chamar a API internamente.
+
+## Regra de arquitetura importante
+
+Mesmo usando `Next.js`, o frontend não é o backend do sistema. A aplicação web deve continuar consumindo a API em `NestJS` como cliente HTTP, preservando a separação entre apresentação e regras de negócio.
+
+## Como evoluir a partir da base atual
+
+1. Criar módulos do frontend por feature de negócio.
+2. Priorizar `Server Components` na composição inicial das telas.
+3. Isolar integrações HTTP em funções específicas de servidor.
+4. Introduzir `Client Components` apenas quando a interação realmente exigir.
+5. Manter contratos estáveis com a API antes de expandir a interface.

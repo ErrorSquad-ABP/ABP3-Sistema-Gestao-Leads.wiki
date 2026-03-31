@@ -1,8 +1,15 @@
-# Quality and Governance
+> Espelho versionado de `docs/quality/README.md`.
+> Fonte primária: [repositório](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/develop/docs/quality/README.md).
 
-## Quality gate local
+# Qualidade e Revisão
 
-Antes de abrir PR, o fluxo esperado é:
+## Objetivo
+
+Este documento consolida o fluxo obrigatório de validação técnica do projeto para reduzir divergência entre o que a equipe roda localmente e o que o GitHub Actions valida no repositório.
+
+## Fluxo local obrigatório
+
+Antes de abrir qualquer pull request, cada integrante deve executar:
 
 1. `npm run format`
 2. `npm run lint`
@@ -10,61 +17,107 @@ Antes de abrir PR, o fluxo esperado é:
 4. `npm run lint:eslint`
 5. `npm run build`
 
-## CI
+Esse fluxo cobre:
 
-O workflow `Quality Gate` valida:
+- formatação automática com `Biome`
+- lint automático com `Biome`
+- checagem estática complementar com `ESLint`
+- validação de tipos com `TypeScript`
+- validação de build do `front` e do `back`
 
-1. `guard:root-package`
-2. `format:check`
-3. `lint:check`
-4. `typecheck`
-5. `lint:eslint`
-6. `build`
+## Fluxo de CI obrigatório
 
-Se qualquer etapa falhar, o status `validate` falha e o merge fica bloqueado nas branches protegidas.
+No GitHub Actions, o workflow `Quality Gate` executa os equivalentes em modo de validação:
 
-## Política do repositório único
+1. `npm run guard:root-package`
+2. `npm run format:check`
+3. `npm run lint:check`
+4. `npm run typecheck`
+5. `npm run lint:eslint`
+6. `npm run build`
 
-O `package.json` da raiz existe apenas para `tooling` e scripts de orquestração. Dependências de aplicação devem ser instaladas por workspace:
+Se qualquer etapa falhar, o status `validate` falha e o merge na `main` fica bloqueado.
+
+## Política de dependências no single repository
+
+O `package.json` da raiz não deve receber dependências de aplicação. Ele existe para:
+
+- tooling compartilhado;
+- scripts de orquestração do repositório único;
+- padronização de qualidade e build.
+
+Instalação correta por workspace:
 
 - frontend: `npm i <pacote> -w front`
 - backend: `npm i <pacote> -w back`
 
-O CI protege isso com `guard:root-package`.
+Se alguém adicionar dependências de runtime na raiz, o CI falha no passo `guard:root-package`.
+## Snyk
 
-## Branch strategy
+O `Snyk` faz parte do padrão operacional do projeto via extensão do VS Code. Neste momento ele atua como apoio ao desenvolvimento local e revisão manual, não como etapa automatizada do GitHub Actions.
 
-- `main`: baseline estável
-- `develop`: integração contínua da equipe
-- `feat/*`, `fix/*`, `docs/*`, `refactor/*`, `chore/*`, `ci/*`, `build/*`, `style/*`, `perf/*`, `test/*`, `revert/*`: trabalho diário
+Extensão recomendada:
 
-Regras importantes:
+- `snyk-security.snyk-vulnerability-scanner`
 
-- `develop` e `main` aceitam mudanças apenas por pull request
-- push direto e force-push em `develop` e `main` são bloqueados
-- PR para `main` sai exclusivamente de `develop`
-- `main` exige `validate` e aprovação de `CODEOWNERS`
-- `develop` também depende de `validate`
-- `@JV-L0pes` e `@Leo-Slv` possuem bypass apenas sobre exigências de pull request na `main`, sem liberar push direto
+## Política de revisão
 
-## Segurança e apoio
+- `develop` e `main` são branches protegidas e aceitam mudanças apenas por pull request.
+- Push direto e force-push em `develop` e `main` são bloqueados.
+- PR para `main` deve sair exclusivamente de `develop`.
+- A `main` exige aprovação com `CODEOWNERS`.
+- A aprovação válida para a `main` deve vir de `@JV-L0pes` ou `@Leo-Slv`.
+- O merge na `main` depende do status `validate` aprovado.
+- O merge na `develop` também depende do status `validate` aprovado.
+- `@JV-L0pes` e `@Leo-Slv` possuem bypass apenas sobre as exigências de pull request da `main`.
+- Esse bypass existe para contingência e governança da liderança, sem liberar push direto nem force-push.
 
-- Biome para formatação e lint base
-- ESLint para qualidade complementar e segurança
-- Snyk via extensão do VS Code
+## Convenções obrigatórias de branch e commit
 
-## Convenções obrigatórias
+As regras do GitHub também validam convenções de nomenclatura para manter o histórico limpo e previsível.
 
-As mensagens de commit seguem `Conventional Commits` e os nomes das branches seguem o mesmo vocabulário-base.
+Padrão aceito para branches de trabalho:
 
-Exemplos válidos:
+- `feat/<slug>`
+- `fix/<slug>`
+- `docs/<slug>`
+- `refactor/<slug>`
+- `chore/<slug>`
+- `ci/<slug>`
+- `build/<slug>`
+- `style/<slug>`
+- `perf/<slug>`
+- `test/<slug>`
+- `revert/<slug>`
 
-- branch: `feat/auth-jwt`
-- branch: `docs/product-backlog-epics`
-- commit: `feat(auth): add jwt login flow`
-- commit: `docs(agile): restructure product backlog by epics`
+Branches permanentes permitidas:
 
-## Referências no repo
+- `main`
+- `develop`
 
-- qualidade: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/quality/README.md
-- contribuição: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/CONTRIBUTING.md
+Padrão aceito para commits:
+
+- `type(scope): mensagem`
+- `type: mensagem`
+
+Tipos aceitos:
+
+- `build`
+- `chore`
+- `ci`
+- `docs`
+- `feat`
+- `fix`
+- `perf`
+- `refactor`
+- `revert`
+- `style`
+- `test`
+
+Exemplos:
+
+- `feat(auth): add jwt login flow`
+- `fix(leads): prevent duplicated active negotiation`
+- `docs(quality): document branch conventions`
+
+O título do pull request continua livre. A validação obrigatória recai sobre o nome da branch e sobre as mensagens de commit.

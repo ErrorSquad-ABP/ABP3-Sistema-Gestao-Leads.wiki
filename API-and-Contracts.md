@@ -1,37 +1,50 @@
-# API and Contracts
+> Espelho versionado de `docs/api/README.md`.
+> Fonte primária: [repositório](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/develop/docs/api/README.md).
+
+# API REST
 
 ## Direção inicial
 
-A API é separada do frontend e deve expor contratos claros para:
+A API será uma aplicação `NestJS` separada, orientada a recursos, com versionamento por prefixo e contratos explícitos entre `front` e `back`.
 
-- autenticação;
-- usuários;
-- equipes;
-- lojas;
-- clientes;
-- leads;
-- negociações;
-- dashboards;
-- logs de auditoria.
+Prefixo inicial sugerido:
 
-## Convenções
+```text
+/api/v1
+```
 
-- prefixo inicial sugerido: `/api/v1`
-- JWT nas rotas protegidas
-- RBAC no backend
-- filtros temporais validados no servidor
-- Swagger como documentação técnica inicial
-- separação entre recursos transacionais e analíticos quando necessário
+## Recursos previstos
 
-## Princípios
+- `/auth`
+- `/users`
+- `/teams`
+- `/stores`
+- `/customers`
+- `/leads`
+- `/negotiations`
+- `/dashboards`
+- `/audit-logs`
 
-- controller é adaptação HTTP, não núcleo da regra de negócio;
-- contratos devem ser previsíveis e estáveis;
-- frontend consome a API por `HTTP/JSON`, sem acesso direto a banco.
-- erros e respostas devem manter formato consistente;
-- paginação e filtros devem ser explícitos.
+## Regras operacionais
 
-## Referência no repo
+- JWT obrigatório para rotas protegidas.
+- RBAC aplicado no backend conforme papel do usuário.
+- Filtros temporais validados no servidor.
+- Logs de acesso e operações com data, hora e usuário responsável.
+- Comunicação com o frontend exclusivamente por `HTTP/JSON`.
 
-- https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/api/README.md
-- https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/architecture/backend-request-flow.md
+## Convenções propostas
+
+- Respostas com payload consistente e códigos HTTP semânticos.
+- Erros de domínio desacoplados da tecnologia de transporte.
+- Paginação e filtros sempre explícitos em query params.
+- Recursos analíticos separados dos recursos transacionais quando necessário.
+- Controllers do Nest funcionando apenas como adaptação HTTP, sem concentrar regra de negócio.
+- Decorators do Nest usados para roteamento, documentação e composição dos contratos da API.
+- Swagger disponível para documentação técnica inicial da API.
+
+## Próximos passos
+
+1. Definir contratos mínimos da Sprint 1.
+2. Criar documentação de endpoints por módulo.
+3. Padronizar formato de erro e metadados de paginação.
