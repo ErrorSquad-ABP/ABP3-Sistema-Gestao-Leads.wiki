@@ -47,7 +47,7 @@ Este backlog deriva do `Product Backlog` e do `Sprint Planning` já aprovados. E
 | Item | Relacionamento | Entregável esperado |
 | --- | --- | --- |
 | Definir schema inicial de usuários, papéis, equipes, lojas, clientes e leads | `US-01` a `US-07` | Modelo relacional coerente com o fluxo principal |
-| Criar ou ajustar migrations da Sprint 1 | `US-01` a `US-07` | Banco versionado para o escopo comprometido |
+| Criar ou ajustar migrations do Prisma da Sprint 1 | `US-01` a `US-07` | Banco versionado para o escopo comprometido |
 | Garantir chaves estrangeiras, constraints e integridade referencial | `US-04` a `US-07` | Persistência consistente e segura |
 | Preparar seeds mínimos de referência quando necessário | `US-01`, `US-03`, `US-04`, `US-05` | Ambiente local reproduzível para desenvolvimento e demonstração |
 

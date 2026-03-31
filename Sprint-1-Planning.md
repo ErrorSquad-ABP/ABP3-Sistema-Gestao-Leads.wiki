@@ -74,7 +74,7 @@ Entregar um fluxo mínimo utilizável para acesso ao sistema e operação inicia
 ### Frente 1 - Banco e modelagem
 
 - consolidar schema inicial de usuários, papéis, equipes, lojas, clientes e leads;
-- evoluir `migrations` necessárias para o escopo da sprint;
+- evoluir schema e `migrations` do Prisma necessárias para o escopo da sprint;
 - preparar seeds mínimos de apoio quando necessário;
 - garantir constraints e chaves estrangeiras para o fluxo principal.
 

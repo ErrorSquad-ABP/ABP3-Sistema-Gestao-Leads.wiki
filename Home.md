@@ -17,7 +17,7 @@ Esta Wiki mantém paridade 1:1 com os artefatos versionados em `docs/` no reposi
 - [[Domain-Building-Blocks]]
 - [[Backend-Request-Flow]]
 - [[API-and-Contracts]]
-- [[Data-and-SQL]]
+- [[Data-and-Persistence]]
 - [[Diagrams]]
 - [[Quality-and-Governance]]
 - [[Documentation-Templates]]
