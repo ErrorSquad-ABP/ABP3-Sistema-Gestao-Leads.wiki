@@ -26,11 +26,13 @@ Esta Wiki mantém paridade 1:1 com os artefatos versionados em `docs/` no reposi
 ### Gestão ágil
 
 - [[Agile]]
+- [[Frontend-Implementation-Backlog]]
 - [[Definition-of-Done]]
 - [[Product-Backlog]]
 - [[Sprint-1-Planning]]
 - [[Sprint-1-Goal]]
 - [[Sprint-1-Backlog]]
+- [[Sprint-1-Task-Breakdown]]
 - [[Sprints]]
 
 ### Artefatos legados e auxiliares

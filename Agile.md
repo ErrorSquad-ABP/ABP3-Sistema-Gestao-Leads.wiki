@@ -24,8 +24,10 @@
 
 - [`definition-of-done.md`](Definition-of-Done)
 - [`product-backlog.md`](Product-Backlog)
+- [`frontend-implementation-backlog.md`](Frontend-Implementation-Backlog)
 - [`sprint-1-goal.md`](Sprint-1-Goal)
 - [`sprint-1-backlog.md`](Sprint-1-Backlog)
+- [`sprint-1-task-breakdown.md`](Sprint-1-Task-Breakdown)
 - [`sprint-1-planning.md`](Sprint-1-Planning)
 - [`sprints.md`](Sprints)
 
