@@ -11,6 +11,7 @@ Esta Wiki mantém paridade 1:1 com os artefatos versionados em `docs/` no reposi
 - [[Documentation]]
 - [[Architecture]]
 - [[Frontend-Next]]
+- [[Frontend-Information-Architecture]]
 - [[Backend-Nest]]
 - [[DDD-Clean-Architecture]]
 - [[Backend-Module-Structure]]

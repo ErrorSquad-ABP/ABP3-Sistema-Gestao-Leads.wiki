@@ -4,6 +4,7 @@
 - [[Documentation]]
 - [[Architecture]]
 - [[Frontend-Next]]
+- [[Frontend-Information-Architecture]]
 - [[Backend-Nest]]
 - [[DDD-Clean-Architecture]]
 - [[Backend-Module-Structure]]
