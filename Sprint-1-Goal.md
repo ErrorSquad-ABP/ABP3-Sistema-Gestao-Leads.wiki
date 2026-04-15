@@ -1,7 +1,9 @@
 > Espelho versionado de `docs/agile/sprint-1-goal.md`.
-> Fonte primária: [repositório](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/develop/docs/agile/sprint-1-goal.md).
+> Fonte primária: [docs/agile/sprint-1-goal.md](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-goal.md).
 
 # Sprint 1 Goal
+
+> Documento histórico de planejamento. A sprint já foi encerrada. Para o resultado consolidado, consulte [`sprint-1-review.md`](./sprint-1-review.md).
 
 ## Objetivo
 

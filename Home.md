@@ -1,14 +1,20 @@
 # Wiki do Projeto
 
-## Objetivo
-
-Esta Wiki mantém paridade 1:1 com os artefatos versionados em `docs/` no repositório principal. A documentação do repo continua sendo a fonte primária; a Wiki funciona como espelho navegável.
+Esta wiki espelha a documentação versionada do repositório principal. A fonte de verdade continua sendo o código e os arquivos em `docs/`.
 
 ## Navegação principal
 
-### Documentação base
+### Estado atual e operação
 
 - [[Documentation]]
+- [[Auth-and-RBAC]]
+- [[Runbooks]]
+- [[Local-Setup]]
+- [[Deploy-and-Operations]]
+- [[API-and-Contracts]]
+
+### Arquitetura
+
 - [[Architecture]]
 - [[Frontend-Next]]
 - [[Frontend-Information-Architecture]]
@@ -17,34 +23,24 @@ Esta Wiki mantém paridade 1:1 com os artefatos versionados em `docs/` no reposi
 - [[Backend-Module-Structure]]
 - [[Domain-Building-Blocks]]
 - [[Backend-Request-Flow]]
-- [[API-and-Contracts]]
 - [[Data-and-Persistence]]
 - [[Diagrams]]
 - [[Quality-and-Governance]]
-- [[Documentation-Templates]]
 
 ### Gestão ágil
 
 - [[Agile]]
-- [[Frontend-Implementation-Backlog]]
 - [[Definition-of-Done]]
 - [[Product-Backlog]]
-- [[Sprint-1-Planning]]
+- [[Frontend-Implementation-Backlog]]
 - [[Sprint-1-Goal]]
+- [[Sprint-1-Planning]]
 - [[Sprint-1-Backlog]]
 - [[Sprint-1-Task-Breakdown]]
+- [[Sprint-1-Review]]
 - [[Sprints]]
-
-### Artefatos legados e auxiliares
-
-- [[Sprint-Planning]]
-- [[Sprint-Goal]]
-- [[Sprint-Backlog]]
-- [[Document-Template]]
-- [[Module-README-Template]]
-- [[Decision-Record-Template]]
 
 ## Fonte primária
 
 - Repositório: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads
-- Docs versionados: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/develop/docs
+- Docs versionados: https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/tree/main/docs

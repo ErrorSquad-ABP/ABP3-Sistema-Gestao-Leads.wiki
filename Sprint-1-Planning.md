@@ -1,7 +1,9 @@
 > Espelho versionado de `docs/agile/sprint-1-planning.md`.
-> Fonte primária: [repositório](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/develop/docs/agile/sprint-1-planning.md).
+> Fonte primária: [docs/agile/sprint-1-planning.md](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-planning.md).
 
 # Sprint 1 Planning
+
+> Documento histórico de planejamento. A sprint já foi encerrada. Para o resultado consolidado, consulte [`sprint-1-review.md`](./sprint-1-review.md).
 
 ## Objetivo
 
@@ -74,7 +76,7 @@ Entregar um fluxo mínimo utilizável para acesso ao sistema e operação inicia
 ### Frente 1 - Banco e modelagem
 
 - consolidar schema inicial de usuários, papéis, equipes, lojas, clientes e leads;
-- evoluir schema e `migrations` do Prisma necessárias para o escopo da sprint;
+- evoluir `migrations` necessárias para o escopo da sprint;
 - preparar seeds mínimos de apoio quando necessário;
 - garantir constraints e chaves estrangeiras para o fluxo principal.
 
@@ -99,7 +101,9 @@ Entregar um fluxo mínimo utilizável para acesso ao sistema e operação inicia
 - estruturar telas de login e sessão;
 - criar fluxo inicial de acesso autenticado;
 - preparar interfaces mínimas para usuários, clientes e leads;
-- integrar a aplicação web com a API via contratos explícitos.
+- integrar a aplicação web com a API via contratos explícitos;
+- decidir por tela quando usar composição com endpoints por recurso e quando justificar endpoint agregador;
+- evitar tratar mocks como direção principal da sprint, priorizando integração real sempre que o backend já sustentar o fluxo.
 
 ### Frente 5 - Documentação e contratos
 
@@ -120,6 +124,7 @@ Entregar um fluxo mínimo utilizável para acesso ao sistema e operação inicia
 - Toda autorização continua centralizada no backend.
 - Nenhuma história será considerada concluída sem aderência ao `Definition of Done`.
 - O escopo deve privilegiar completude funcional mínima, não volume de endpoints.
+- A API deve seguir orientação por recurso como padrão; endpoint agregador é exceção consciente para dashboards e telas realmente pesadas.
 - Se houver risco de sobrecarga, `US-08` é a primeira candidata a sair do compromisso principal.
 - O time deve fechar a sprint com demonstração funcional dos fluxos entregues.
 
@@ -140,9 +145,68 @@ Entregar um fluxo mínimo utilizável para acesso ao sistema e operação inicia
 - lead pode ser criado, listado e editado com os vínculos essenciais;
 - a entrega consegue ser demonstrada em ambiente local via Docker.
 
+## Registro de decisões arquiteturais da sprint
+
+As decisões abaixo foram registradas ao longo da Sprint 1 para evitar perda de contexto entre planning, implementação e Trello.
+
+### `DEC-01` - API orientada por recurso como padrão
+
+- `auth`, `users`, `teams`, `stores`, `customers` e `leads` devem seguir desenho por recurso.
+- Subrotas entram quando um bloco derivado ainda pertence claramente ao recurso principal.
+- Endpoint agregador é exceção deliberada, não padrão automático da API.
+
+### `DEC-02` - Endpoint agregador restrito a telas que realmente pedem carga unificada
+
+- `dashboards` são o caso mais claro de endpoint agregador por tela.
+- Detalhes complexos, como um futuro `lead overview`, só devem ganhar endpoint próprio se a composição por recurso realmente ficar cara ou confusa.
+- Telas simples e CRUDs continuam compostos por contratos menores e reutilizáveis.
+
+### `DEC-03` - Sprint 1 prioriza integração real sobre mocks como direção principal
+
+- A sprint pode conviver com lacunas temporárias de integração, mas o direcionamento oficial do produto não deve depender de uma camada de mocks como estratégia de evolução.
+- Sempre que o backend já sustentar o fluxo, o frontend deve preferir integração real por contrato explícito.
+
+### `DEC-04` - O frontend da sprint é uma aplicação autenticada, não um site institucional
+
+- O produto demonstrável da Sprint 1 é uma interface operacional autenticada.
+- Referências visuais da 1000 Valle e de blocos `shadcn` entram como linguagem de interface, não como justificativa para desviar o escopo para landing page ou marketing.
+
+## Snapshot do estado real da sprint em `2026-04-07`
+
+Este snapshot existe para manter o planning coerente com o que já está integrado em `develop` e com o que ainda permanece aberto no board.
+
+### Já sustentado pelo repositório
+
+- `S1-DAT-01` a `S1-DAT-06`
+- `S1-AUTH-01` a `S1-AUTH-05`
+- `S1-AUTH-08`
+- `S1-ADM-01` a `S1-ADM-03`
+- `S1-CRM-04` a `S1-CRM-08`
+- `S1-DOC-05`
+
+### Em andamento no recorte da sprint
+
+- `S1-DOC-04`
+- `S1-AUTH-09`
+- `S1-AUTH-10`
+- `S1-FRONT-01`
+
+### Ainda abertos para fechamento do objetivo da sprint
+
+- `S1-AUTH-06` e `S1-AUTH-07`
+- `S1-ADM-04` a `S1-ADM-08`
+- `S1-CRM-01` a `S1-CRM-03`
+- `S1-DAT-07`
+- `S1-QA-01` e `S1-QA-02`
+
+### Mantidos como corte natural caso a sprint aperte
+
+- `S1-CRM-09`
+- `S1-FRONT-14`
+
 ## Relação com o Definition of Done
 
-Esta sprint adota integralmente os critérios definidos em `[definition-of-done.md](Definition-of-Done)`, especialmente:
+Esta sprint adota integralmente os critérios definidos em `[definition-of-done.md](./definition-of-done.md)`, especialmente:
 
 - PR aberto com template preenchido;
 - revisão técnica realizada;
