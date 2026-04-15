@@ -9,6 +9,7 @@
 - [[Architecture]]
 - [[Frontend-Next]]
 - [[Frontend-Information-Architecture]]
+- [[Frontend-App-Shell]]
 - [[Backend-Nest]]
 - [[DDD-Clean-Architecture]]
 - [[Backend-Module-Structure]]

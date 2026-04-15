@@ -18,6 +18,7 @@ Esta wiki espelha a documentação versionada do repositório principal. A fonte
 - [[Architecture]]
 - [[Frontend-Next]]
 - [[Frontend-Information-Architecture]]
+- [[Frontend-App-Shell]]
 - [[Backend-Nest]]
 - [[DDD-Clean-Architecture]]
 - [[Backend-Module-Structure]]
