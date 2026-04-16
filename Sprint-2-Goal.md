@@ -1,6 +1,3 @@
-> Espelho versionado de `docs/agile/sprint-2-goal.md`.
-> Fonte primária: [`docs/agile/sprint-2-goal.md`](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-2-goal.md).
-
 # Sprint 2 Goal
 
 ## Objetivo
@@ -21,8 +18,8 @@ A Sprint 1 deixou pronto o núcleo transacional do sistema:
 
 O principal gap do produto agora está em:
 
-- veículos;
-- negociações;
+- frontend de veículos;
+- frontend de negociações;
 - dashboards;
 - detalhe operacional do lead;
 - filtros temporais;

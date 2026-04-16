@@ -1,6 +1,3 @@
-> Espelho versionado de `docs/runbooks/deploy.md`.
-> Fonte primária: [docs/runbooks/deploy.md](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/runbooks/deploy.md).
-
 # Runbook - Deploy e Operação
 
 ## Objetivo
@@ -85,11 +82,14 @@ Já estão operacionais em produção:
 - gestão de lojas
 - gestão de equipas
 - CRUD de leads
+- API de negociações
+- API de veículos
 
 Ainda não estão fechados como feature de produto:
 
 - dashboards reais
 - módulo de negociações no frontend
+- módulo de veículos no frontend
 - logs administrativos
 
 ## Operação de banco
