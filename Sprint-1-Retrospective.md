@@ -1,5 +1,5 @@
 > Espelho versionado de `docs/agile/sprint-1-retrospective.md`.
-> Fonte primária: [`docs/agile/sprint-1-retrospective.md`](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-retrospective.md).
+> Fonte primária: [docs/agile/sprint-1-retrospective.md](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-1-retrospective.md).
 
 # Sprint 1 Retrospective
 

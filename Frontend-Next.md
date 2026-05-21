@@ -1,5 +1,5 @@
 > Espelho versionado de `docs/architecture/next-frontend.md`.
-> Fonte primária: [repositório](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/develop/docs/architecture/next-frontend.md).
+> Fonte primária: [docs/architecture/next-frontend.md](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/architecture/next-frontend.md).
 
 # Frontend com Next.js
 

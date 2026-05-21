@@ -1,5 +1,5 @@
 > Espelho versionado de `docs/architecture/ddd-clean-architecture.md`.
-> Fonte primária: [repositório](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/develop/docs/architecture/ddd-clean-architecture.md).
+> Fonte primária: [docs/architecture/ddd-clean-architecture.md](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/architecture/ddd-clean-architecture.md).
 
 # DDD e Clean Architecture no Backend
 

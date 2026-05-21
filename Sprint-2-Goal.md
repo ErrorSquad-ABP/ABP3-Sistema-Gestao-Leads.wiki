@@ -1,4 +1,9 @@
+> Espelho versionado de `docs/agile/sprint-2-goal.md`.
+> Fonte primária: [docs/agile/sprint-2-goal.md](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/sprint-2-goal.md).
+
 # Sprint 2 Goal
+
+> Documento histórico de planejamento. A sprint foi encerrada documentalmente em `20/05/2026`. Para o resultado consolidado, consulte [`sprint-2-review.md`](./sprint-2-review.md).
 
 ## Objetivo
 

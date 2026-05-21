@@ -1,5 +1,5 @@
 > Espelho versionado de `docs/architecture/domain-building-blocks.md`.
-> Fonte primária: [repositório](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/develop/docs/architecture/domain-building-blocks.md).
+> Fonte primária: [docs/architecture/domain-building-blocks.md](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/architecture/domain-building-blocks.md).
 
 # Building Blocks de Domínio
 
@@ -106,6 +106,8 @@ O contrato define intenção. A infraestrutura define detalhe técnico.
 - não cabe naturalmente dentro de uma única entidade;
 - precisa ser reutilizada;
 - combina múltiplos critérios.
+
+O contrato compartilhado no backend é **assíncrono**: `isSatisfiedBy` retorna `Promise<boolean>`. Assim, especificações puramente em memória e especificações que consultam repositório (por exemplo unicidade de e-mail) implementam a **mesma interface**, sem tipo paralelo nem adaptadores.
 
 Ela deve ser adotada quando realmente trouxer clareza. Não precisa ser introduzida por formalismo.
 

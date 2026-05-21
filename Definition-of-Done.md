@@ -1,5 +1,5 @@
 > Espelho versionado de `docs/agile/definition-of-done.md`.
-> Fonte primária: [repositório](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/develop/docs/agile/definition-of-done.md).
+> Fonte primária: [docs/agile/definition-of-done.md](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/agile/definition-of-done.md).
 
 # Definition of Done
 

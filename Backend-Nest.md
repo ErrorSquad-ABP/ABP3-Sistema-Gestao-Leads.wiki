@@ -1,5 +1,5 @@
 > Espelho versionado de `docs/architecture/nest-backend.md`.
-> Fonte primária: [repositório](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/develop/docs/architecture/nest-backend.md).
+> Fonte primária: [docs/architecture/nest-backend.md](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/architecture/nest-backend.md).
 
 # Backend com NestJS
 
@@ -29,10 +29,10 @@ Em resumo: o objetivo não é usar Nest por moda, mas por alinhamento com separa
 
 Guias complementares:
 
-- [`ddd-clean-architecture.md`](DDD-Clean-Architecture)
-- [`backend-module-structure.md`](Backend-Module-Structure)
-- [`domain-building-blocks.md`](Domain-Building-Blocks)
-- [`backend-request-flow.md`](Backend-Request-Flow)
+- [`ddd-clean-architecture.md`](./ddd-clean-architecture.md)
+- [`backend-module-structure.md`](./backend-module-structure.md)
+- [`domain-building-blocks.md`](./domain-building-blocks.md)
+- [`backend-request-flow.md`](./backend-request-flow.md)
 
 ## Como o NestJS será usado neste projeto
 

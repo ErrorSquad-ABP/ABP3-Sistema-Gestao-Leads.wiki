@@ -1,5 +1,5 @@
 > Espelho versionado de `docs/architecture/README.md`.
-> Fonte primária: [repositório](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/develop/docs/architecture/README.md).
+> Fonte primária: [docs/architecture/README.md](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/architecture/README.md).
 
 # Arquitetura
 
@@ -53,13 +53,14 @@ Os detalhes da arquitetura foram divididos por assunto para evitar uma documenta
 
 | Guia | Foco |
 | --- | --- |
-| [`next-frontend.md`](Frontend-Next) | Estrutura e uso do frontend em Next.js |
-| [`nest-backend.md`](Backend-Nest) | Uso do NestJS no backend e integração com a arquitetura |
-| [`ddd-clean-architecture.md`](DDD-Clean-Architecture) | Princípios de DDD, Clean Architecture e regra de dependência |
-| [`backend-module-structure.md`](Backend-Module-Structure) | Estrutura modular do backend e papel de cada camada |
-| [`domain-building-blocks.md`](Domain-Building-Blocks) | Entities, Value Objects, eventos, repositórios e outros building blocks |
-| [`backend-request-flow.md`](Backend-Request-Flow) | Fluxo de requisição, responsabilidades e passagem entre camadas |
-| [`../diagrams/README.md`](Diagrams) | Catálogo de diagramas e links visuais do projeto |
+| [`next-frontend.md`](./next-frontend.md) | Estrutura e uso do frontend em Next.js |
+| [`frontend-information-architecture.md`](./frontend-information-architecture.md) | Arquitetura da Informação, UX, diagramas Mermaid e plano de implementação do frontend (escopo RF01–RF07) |
+| [`nest-backend.md`](./nest-backend.md) | Uso do NestJS no backend e integração com a arquitetura |
+| [`ddd-clean-architecture.md`](./ddd-clean-architecture.md) | Princípios de DDD, Clean Architecture e regra de dependência |
+| [`backend-module-structure.md`](./backend-module-structure.md) | Estrutura modular do backend e papel de cada camada |
+| [`domain-building-blocks.md`](./domain-building-blocks.md) | Entities, Value Objects, eventos, repositórios e outros building blocks |
+| [`backend-request-flow.md`](./backend-request-flow.md) | Fluxo de requisição, responsabilidades e passagem entre camadas |
+| [`../diagrams/README.md`](../diagrams/README.md) | Catálogo de diagramas e links visuais do projeto |
 
 ## Diagramas catalogados neste momento
 
@@ -68,7 +69,11 @@ Os diagramas externos já classificados e referenciados para arquitetura são:
 - `DG-CLS-01`: `Implementation Lead Management System`, diagrama de classes externo em `../diagrams/README.md`;
 - `DG-CLS-02`: `Domain Lead Management System`, diagrama de classes externo em `../diagrams/README.md`.
 
-## Módulos previstos
+Diagramas Mermaid versionados no repositório:
+
+- `DG-IA-FRONT-01`: fluxos de IA/UX do frontend em [`frontend-information-architecture.md`](./frontend-information-architecture.md) (também em `../diagrams/README.md`).
+
+## Módulos ativos ou representados na arquitetura
 
 - `auth`
 - `users`
@@ -76,9 +81,11 @@ Os diagramas externos já classificados e referenciados para arquitetura são:
 - `stores`
 - `customers`
 - `leads`
-- `negotiations`
+- `vehicles`
+- `deals`
 - `dashboards`
-- `audit-logs`
+- `analytic-dashboard`
+- `audit-logs` como base transversal em fechamento final
 
 ## Padrões de projeto que serão explicitados no projeto
 
@@ -98,7 +105,7 @@ Os diagramas externos já classificados e referenciados para arquitetura são:
 - Regras de negócio não devem ficar em controllers, páginas ou componentes React.
 - O backend não deve ter uma pasta global `src/infrastructure`; cada módulo implementa sua própria infraestrutura.
 - Dependências compartilhadas devem ir para `shared` somente quando realmente forem transversais.
-- `audit-logs` deve ser tratado como preocupação transversal, preferencialmente por eventos internos, middlewares ou serviços de auditoria centralizados.
+- `audit-logs` deve ser tratado como preocupação transversal, com cobertura completa finalizada na Sprint 3 por eventos, serviços de auditoria centralizados ou instrumentação explícita nos casos de uso críticos.
 - O `package.json` da raiz deve conter apenas tooling e scripts de orquestração do repositório único.
 
 ## Estratégia de crescimento e escala
@@ -126,6 +133,6 @@ Como o domínio exige indicadores operacionais e analíticos, o backend foi pens
 ## Próximos artefatos
 
 - Diagrama de componentes
-- Diagrama de classes
 - Diagramas de sequência dos fluxos críticos
 - Registro de decisões arquiteturais
+- Matriz requisito x entrega para fechamento final da ABP

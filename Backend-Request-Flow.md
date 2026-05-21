@@ -1,5 +1,5 @@
 > Espelho versionado de `docs/architecture/backend-request-flow.md`.
-> Fonte primária: [repositório](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/develop/docs/architecture/backend-request-flow.md).
+> Fonte primária: [docs/architecture/backend-request-flow.md](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/architecture/backend-request-flow.md).
 
 # Fluxo de Requisição no Backend
 

@@ -1,5 +1,5 @@
 > Espelho versionado de `docs/architecture/backend-module-structure.md`.
-> Fonte primária: [repositório](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/develop/docs/architecture/backend-module-structure.md).
+> Fonte primária: [docs/architecture/backend-module-structure.md](https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads/blob/main/docs/architecture/backend-module-structure.md).
 
 # Estrutura Modular do Backend
 
