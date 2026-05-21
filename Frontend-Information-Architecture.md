@@ -3,8 +3,8 @@
 
 # Frontend - Estado Atual, IA e Direção de Evolução
 
-**Versão:** 4.0  
-**Data:** 2026-05-20  
+**Versão:** 4.0
+**Data:** 2026-05-20
 **Ramo de referência:** `develop`
 
 ## Objetivo
